@@ -54,3 +54,42 @@ button {
 button:hover {
   background: #0ea5e9;
 }
+.quiz-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.quiz-card input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+.quiz-card button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 5px;
+  border: none;
+  background: #38bdf8;
+  cursor: pointer;
+}
+
+.quiz-card button:hover {
+  background: #0ea5e9;
+}
+
+#quiz-result {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#quiz-score {
+  margin-top: 10px;
+  color: #facc15;
+  font-weight: bold;
+}
