@@ -1,22 +1,17 @@
-function addNote() {
-  const input = document.getElementById("noteInput");
-  const noteText = input.value;
+function toggle(element) {
+  const content = element.nextElementSibling;
 
-  if (noteText === "") return;
+  if (content.style.display === "block") {
+    content.style.display = "none";
+  } else {
+    content.style.display = "block";
+  }
+}
 
-  const li = document.createElement("li");
-  li.textContent = noteText;
+function copyCode(id) {
+  const text = document.getElementById(id).innerText;
 
-  // delete button
-  const btn = document.createElement("button");
-  btn.textContent = "Delete";
-  btn.onclick = function () {
-    li.remove();
-  };
-
-  li.appendChild(btn);
-
-  document.getElementById("notesList").appendChild(li);
-
-  input.value = "";
+  navigator.clipboard.writeText(text).then(() => {
+    alert("Copied!");
+  });
 }

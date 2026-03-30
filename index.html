@@ -1,18 +1,62 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Notes App</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git Notes</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <h1>My Notes</h1>
+<h1>🚀 Git & GitHub Notes</h1>
 
-  <input type="text" id="noteInput" placeholder="Write a note">
-  <button onclick="addNote()">Add</button>
+<div class="container">
 
-  <ul id="notesList"></ul>
+  <div class="card">
+    <h2 onclick="toggle(this)">✏️ Workflow</h2>
+    <div class="content">
+      <pre id="code1">git status
+git add .
+git commit -m "message"
+git push origin main</pre>
+      <button onclick="copyCode('code1')">Copy</button>
+    </div>
+  </div>
 
-  <script src="script.js"></script>
+  <div class="card">
+    <h2 onclick="toggle(this)">🌿 Branch</h2>
+    <div class="content">
+      <pre id="code2">git checkout -b feature-name
+git switch main
+git merge feature-name</pre>
+      <button onclick="copyCode('code2')">Copy</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 onclick="toggle(this)">🌐 Remote</h2>
+    <div class="content">
+      <pre id="code3">git remote add origin URL
+git push -u origin main
+git pull origin main</pre>
+      <button onclick="copyCode('code3')">Copy</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 onclick="toggle(this)">⚠️ Undo</h2>
+    <div class="content">
+      <pre id="code4">git restore file.txt
+git restore --staged file.txt
+git reset --soft HEAD~1
+git reset --hard HEAD~1</pre>
+      <button onclick="copyCode('code4')">Copy</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
